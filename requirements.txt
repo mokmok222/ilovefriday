@@ -1,7 +1,6 @@
 streamlit
-yfinance
+httpx
 pandas
-fredapi
-ta
+numpy
 plotly
-ccxt
+yfinance>=0.2.40
